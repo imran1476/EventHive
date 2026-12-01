@@ -20,5 +20,9 @@ export const bookingController = {
     const bookings = await bookingService.listMine(currentUser(req));
     sendSuccess(res, 200, "Bookings retrieved successfully", bookings);
   },
-
+  async cancel(req: Request, res: Response): Promise<void> {
+    const booking = await bookingService.cancel(currentUser(req), parseId(req.params.id));
+    sendSuccess(res, 200, "Booking cancelled successfully", booking);
+  },
+};
 
