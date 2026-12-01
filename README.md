@@ -4,8 +4,8 @@ Event & Ticket Booking Platform backend: community events, seat-count inventory,
 
 | | |
 |---|---|
-| **Live URL** | `https://YOUR-APP.vercel.app` ← replace after deploying |
-| **GitHub** | `https://github.com/YOUR-USERNAME/eventhive-api` |
+| **Live URL** | `https://eventhive-api-dusky.vercel.app/` ← replace after deploying |
+| **GitHub** | `https://github.com/imran1476/EventHive` |
 | **Interview Video** | `https://drive.google.com/...` or `https://youtu.be/...` ← replace |
 
 ## Tech stack
