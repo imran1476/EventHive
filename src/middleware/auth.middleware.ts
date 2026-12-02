@@ -38,7 +38,7 @@ export function authenticate(req: Request, _res: Response, next: NextFunction): 
   }
 }
 
-/** Role-based access control. Must run after `authenticate`. */
+
 export const authorize =
   (...roles: UserRole[]) =>
   (req: Request, _res: Response, next: NextFunction): void => {

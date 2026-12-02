@@ -22,8 +22,7 @@ async function bootstrap(): Promise<void> {
   }
 }
 
-// On Vercel the platform invokes the exported Express app per request (serverless),
-// so we only open a port when running as a normal Node process (local, Render, Railway).
+
 if (!env.IS_SERVERLESS) {
   void bootstrap();
 }
