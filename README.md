@@ -6,7 +6,7 @@ Event & Ticket Booking Platform backend: community events, seat-count inventory,
 |---|---|
 | **Live URL** | `https://eventhive-api-dusky.vercel.app/` ← replace after deploying |
 | **GitHub** | `https://github.com/imran1476/EventHive` |
-| **Interview Video** | `https://drive.google.com/...` or `https://youtu.be/...` ← replace |
+| **Interview Video** | `https://drive.google.com/drive/folders/1-0CSTXyV5-ZmSh62soxjovvcl1tTCv4p?usp=sharing` ← replace |
 
 ## Tech stack
 
